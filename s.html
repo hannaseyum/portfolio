@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+   
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #080122;
+        }
+
+       
+        header {
+            background: #050116;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 { font-size: 2.3em; }
+        header p { margin-top: 10px;  }
+
+       
+        nav {
+            background: #0b0227;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(170, 161, 159);
+            margin:  15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover { color: #ffcc00; }
+
+       
+        section {
+         padding: 20px 20px;
+        max-width: 950px;
+         margin: auto;
+           
+           
+        }
+
+        h2 {
+            text-align: center;
+            color: rgb(170, 161, 159);
+            margin-bottom: 30px;
+        }
+        p{
+            color:  rgb(170, 161, 159);
+            font-size:large;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+        
+    }
+
+        
+        .project-card {
+            background: rgb(14, 20, 99);
+            padding: 20px;
+            
+            margin: 15px 0 ;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(88, 75, 15, 0.1);
+            transition: 0.5s;
+ 
+ 
+           
+           
+           
+        }
+
+        .project-card:hover {
+            transform: translatex(-50px);
+    
+      
+    
+        }
+
+        
+        .contact-btn {
+     display:flex;
+     margin: 30px auto;
+     padding: 12px 25px;
+     background: #18044e;
+     color: rgb(38, 144, 177);
+     border: none;
+     border-radius: 8px;
+     font-size: 1em;
+    
+ }
+        .contact-btn:hover {
+            background: #db680a;
+        }
+  footer {
+            background: #07057a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+  
+    <header>
+        <h1>Hi, I'm Hana</h1>
+        <p>Frontend Developer • Designer  </p>
+    </header>
+
+   
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+  
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a beginner web developer who loves building clean and simple websites.
+            I enjoy learning HTML, CSS, and JavaScript and creating beautiful designs.
+        </p>
+    </section>
+
+    
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Project One</h3>
+            <p>A simple responsive website layout using HTML and CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project Two</h3>
+         <p>Educational website using html and css</p> 
+        </div>
+
+        <div class="project-card">
+            <h3>Project Three</h3>
+            <p>A portfolio design with clean UI and smooth animations.</p>
+        </div>
+    </section>
+
+   
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p style="text-align:center;">Click the button below to see my email.</p>
+        <button class="contact-btn" onclick="showEmail()">Show Email</button>
+        <p id="email" style="text-align:center; font-weight:bold;"></p>
+    </section>
+
+    
+    <footer>
+        © 2025 My Portfolio. All Rights Reserved.
+    </footer>
+
+  
+    <script>
+        function showEmail() {
+            document.getElementById("email").textContent = "hanaseyum9@gmail.com";
+        }
+    </script>
+
+</body>
+</html>
